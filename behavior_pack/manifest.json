@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "The Hollow",
+    "description": "A thunderous midnight, a cursed ritual, and the feeling that something is behind you.",
+    "uuid": "8e53a942-a5f6-4b13-83e4-b1e6db0a9812",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "description": "The Hollow behavior pack",
+      "uuid": "bec4673e-d64f-4370-980e-f2c2662320fb",
+      "version": [1, 0, 0]
+    }
+  ]
+}
